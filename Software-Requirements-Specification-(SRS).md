@@ -3,7 +3,7 @@
 
                                   e-Repairing
 
-1.Introduction :
+## 1.Introduction :
 Most of the time there are some most used technologies like laptop ,television ,computer being damaged. There is no option to go outside to repair them. Sometimes this things remain unrepaired for not going to the technicians. Sometimes the technologies don’t work after repairing when coming back to ourselves. For that reason we have to give it back for again repairing. For our project, we propose the online service where the technicians will be sent by the purpose of customer’s request. Besides there are some technology companies they can manage their client’s using this website.
 This is basically a website where user can get the home service to repair their damaged technologies. As an admin user can handle their customers by accepting the requests assign their technicians
 
