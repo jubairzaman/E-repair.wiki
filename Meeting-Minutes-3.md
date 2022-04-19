@@ -12,7 +12,7 @@ Action	Allocated team member(s)	deadline
 * Coding for function “User Registration/Login” 	                    JZ	19/04/2022
 * Coding for function “User Request” 	JZ	19/04/2022
 * Coding for function “Technician List” 	RA	19/04/2022
-*          Coding for function “Assign wok” 	RA	19/04/2022
-*            Coding for function “Asset List” 	FFR	19/04/2022
-*         Coding for function “Work Report” 	FFR	19/04/2022
+* Coding for function “Assign wok” 	RA	19/04/2022
+* Coding for function “Asset List” 	FFR	19/04/2022
+* Coding for function “Work Report” 	FFR	19/04/2022
 
