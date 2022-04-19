@@ -1,4 +1,4 @@
-Coding Standards: (Python)
+Coding Standards: (PHP)
 Naming Conventions:
 Variable Name:
 •	A variable starts with the $ sign, followed by the name of the variable
